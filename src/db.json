@@ -1,0 +1,143 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "刺绣",
+      "status": 1,
+      "sort": 1,
+      "created_at": "2026-06-01T10:00:00+08:00"
+    },
+    {
+      "id": 2,
+      "name": "银饰",
+      "status": 1,
+      "sort": 2,
+      "created_at": "2026-06-03T10:00:00+08:00"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "手工刺绣围巾",
+      "category": "刺绣",
+      "categoryId": 1,
+      "inheritor": "王秀英",
+      "price": 299,
+      "inventory": 15,
+      "status": 1,
+      "description": "纯手工刺绣围巾，采用传统苗绣工艺",
+      "images": [],
+      "created_at": "2026-06-01T10:00:00+08:00"
+    },
+    {
+      "name": "苗银手镯",
+      "category": "银饰",
+      "categoryId": 2,
+      "inheritor": "杨文华",
+      "price": 599,
+      "inventory": 10,
+      "status": 1,
+      "description": "",
+      "images": [],
+      "created_at": "2026-06-25T06:41:36.275Z",
+      "id": 2
+    }
+  ],
+  "skus": [
+    {
+      "id": 1,
+      "productId": 1,
+      "productName": "手工刺绣围巾",
+      "skuName": "红色",
+      "inventory": 15,
+      "unit": "件",
+      "status": "在售"
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "productName": "手工刺绣围巾",
+      "skuName": "蓝色",
+      "inventory": 7,
+      "unit": "件",
+      "status": "在售"
+    },
+    {
+      "productId": 2,
+      "productName": "苗银手镯",
+      "skuName": "红色",
+      "inventory": 10,
+      "unit": "件",
+      "status": "在售",
+      "id": 4
+    },
+    {
+      "productId": 2,
+      "productName": "苗银手镯",
+      "skuName": "蓝色",
+      "inventory": 10,
+      "unit": "件",
+      "status": "在售",
+      "id": 5
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD20260622001",
+      "userId": 1,
+      "userName": "张三",
+      "productIds": [
+        1
+      ],
+      "productNames": "手工刺绣围巾",
+      "totalAmount": 299,
+      "status": "待发货",
+      "logistics": "暂无",
+      "created_at": "2026-06-20T14:30:00+08:00",
+      "updated_at": "2026-06-20T14:30:00+08:00"
+    },
+    {
+      "id": "ORD20260622002",
+      "userId": 2,
+      "userName": "李四",
+      "productIds": [
+        2
+      ],
+      "productNames": "苗银手镯",
+      "totalAmount": 599,
+      "status": "已完成",
+      "logistics": "顺丰快递 SF1234567890",
+      "created_at": "2026-06-19T10:20:00+08:00",
+      "updated_at": "2026-06-20T10:00:00+08:00",
+      "shipTime": "2026-06-20T10:00:00+08:00"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "userId": 1,
+      "userName": "王小明",
+      "orderId": "ORD20260622001",
+      "productId": 1,
+      "comment": "产品质量很好，刺绣精美，物流也很快！",
+      "rating": 5,
+      "createAt": "2026-06-20T14:30:00+08:00",
+      "isHidden": false,
+      "isDeleted": 0,
+      "reply": "感谢",
+      "updatedAt": "2026-06-23T01:16:58.559Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "userName": "李小红",
+      "orderId": "ORD20260622002",
+      "productId": 2,
+      "comment": "手镯很漂亮，但是有点小",
+      "rating": 4,
+      "createAt": "2026-06-19T10:20:00+08:00",
+      "isHidden": true,
+      "isDeleted": 0
+    }
+  ]
+}
